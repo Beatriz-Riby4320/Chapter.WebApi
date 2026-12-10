@@ -1,0 +1,6 @@
+@Chapter.WebApi_HostAddress = http://localhost:5254
+
+GET {{Chapter.WebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
